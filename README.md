@@ -62,6 +62,9 @@ The goal of this project is to predict whether a customer will churn (leave) a t
 - Model evaluation highlighted class imbalance, affecting precision and recall.
 
 ---
-Mayssa Mhira 
 ## Conclusion
 The Random Forest model performs reasonably well for churn prediction. Insights from feature importance can help the telecom company design retention strategies.
+
+
+Mayssa Mhira 
+
